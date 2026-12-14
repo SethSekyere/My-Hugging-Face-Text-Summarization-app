@@ -20,7 +20,7 @@ pinned: false
 
 A web app that turns long text into a short summary, built with Hugging Face Transformers and Gradio.
 
-**Live demo:** [https://huggingface.co/spaces/SethSekyere/Seth-Text-Summarization]
+**Live demo:** (https://huggingface.co/spaces/SethSekyere/Seth-Text-Summarization)
 
 ![App screenshot]("https://github.com/user-attachments/assets/c8ad0a70-445f-4645-8ea9-6cba33e73d88")
 
