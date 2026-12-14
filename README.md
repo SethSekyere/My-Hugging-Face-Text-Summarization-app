@@ -31,7 +31,7 @@ A web app that turns long text into a short summary, built with Hugging Face Tra
 
 ## Run locally
 ```bash
-git clone[ <your-repo-url>](https://github.com/SethSekyere/My-Hugging-Face-Text-Summarization-app)
+git clone https://github.com/SethSekyere/My-Hugging-Face-Text-Summarization-app
 cd My-Hugging-Face-Text-Summarization-app
 python -m venv .venv && source .venv/bin/activate
 make install
