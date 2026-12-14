@@ -22,7 +22,7 @@ A web app that turns long text into a short summary, built with Hugging Face Tra
 
 **Live demo:** [https://huggingface.co/spaces/SethSekyere/Seth-Text-Summarization]
 
-![App screenshot]("https://github.com/user-attachments/assets/c8ad0a70-445f-4645-8ea9-6cba33e73d88" />)
+![App screenshot]("https://github.com/user-attachments/assets/c8ad0a70-445f-4645-8ea9-6cba33e73d88")
 
 ## How it works
 - Uses the pretrained `facebook/bart-large-cnn` model through the Transformers `pipeline` API
