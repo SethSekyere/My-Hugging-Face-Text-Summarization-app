@@ -1,3 +1,6 @@
 gradio==5.49.1
 transformers==4.57.6
 torch
+black
+pylint
+pytest
