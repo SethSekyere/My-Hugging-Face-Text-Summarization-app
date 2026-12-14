@@ -15,9 +15,9 @@ jobs:
           fetch-depth: 0
       - name: Add remote 
         env:
-          HF: ${{ secrets.HG }}
+          HF: ${{ secrets.HF }}
         run: git remote add space https://SethSekyere:$HF@huggingface.co/spaces/SethSekyere/Seth-Text-Summarization
       - name: Push to hub
         env:
-          HF: ${{ secrets.HG }}
+          HF: ${{ secrets.HF }}
         run: git push --force https://SethSekyere:$HF@huggingface.co/spaces/SethSekyere/Seth-Text-Summarization main
